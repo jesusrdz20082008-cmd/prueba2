@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+
+<style>
+  
+  #seccion2 p[contenteditable="true"] {
+    color: blue;
+    outline: none;
+    cursor: text;
+  }
+
+  
+  #parte-con-borde {
+    border: 3px solid black;
+    padding: 20px;
+    margin: 20px 0;
+    background-color: black;
+    color: white;
+  }
+
+  
+  .boton-general {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 20px;
+    color: #ffffff;
+    background-color: #111111;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .boton-general:hover {
+    background-color: #ffffff;
+    color: #000000;
+  }
+
+  
+  input[type="submit"], input[type="reset"] {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 6px;
+    background-color: #222;
+    color: white;
+    border: 2px solid white;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  input[type="submit"]:hover,
+  input[type="reset"]:hover {
+    background-color: white;
+    color: black;
+  }
+
+</style>
+
+</head>
+<body>
+
+<!-- Botón de regresar -->
+<a class="boton-general" href="../PAG WEB/indice.html">
+  REGRESAR AL INICIO
+</a>
+
+<div id="parte-con-borde">
+
+<form action="mailto:jesus.rdz20082008@gmail.com" method="post">
+
+Tu Nombre <input type="text" name="nombre" size="30">
+<br><br>
+
+Tu Clave <input type="password" name="control" size="8">
+
+<p>Archivos a Enviar</p>
+
+<input type="checkbox" name="archivo" value="Manual"> Manual de Html <br>
+<input type="checkbox" name="archivo" value="Word"> Manual de Word <br>
+<input type="checkbox" name="archivo" value="Excel"> Manual de Excel <br><br>
+
+<p>Tu Edad</p>
+<input type="radio" name="edad" value="-20"> Menos de 20 años <br>
+<input type="radio" name="edad" value="20-40"> Entre 20 y 40 años <br>
+<input type="radio" name="edad" value="+40"> Más de 40 años <br><br>
+
+<input type="hidden" name="lugar" value="pagina personal">
+
+<p>Cómo nos localizaste</p>
+<select name="donde">
+  <option>De casualidad</option>
+  <option>Usando Yahoo</option>
+  <option>Me la comentaron</option>
+</select>
+
+<p>Tus Comentarios</p>
+<textarea name="comentario" rows="5" cols="40"></textarea>
+<br><br>
+
+<input type="submit" value="Enviar">
+<input type="reset" value="Borrar">
+<a href="mailto:jesus.rdz20082008@gmail.com?subject=Hola%20maestra&body=Mensaje%20aqui">
+  Enviar correo
+</a>
+</form>
+
+</div>
+</body>
+</html>

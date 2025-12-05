@@ -1,0 +1,48 @@
+h1{/*subtemas/encabezado*/
+    color:rgb(0, 0, 0);
+}
+h2{/*titulo de motos*/
+    color: lab(26.93% 49.67 39.85);
+}
+h3{/*titulo*/
+
+    color:rgb(51, 45, 98)
+}
+h4{
+    color:rgb(72, 182, 47)
+}
+
+img {
+    margin: 20px;                 
+    padding: 10px;                
+    background-color: #0a0a0a;    
+    border: 2px solid #ffffff;    
+    border-radius: 12px;          
+    box-shadow: 0 0 20px #444;    
+    width: 700px;
+    height: 500px;
+    display: inline-block;
+}
+
+#cabecera3 {
+    color: royalblue;
+}
+.text-coral{
+    color:coral;
+}
+body{
+background-color:lightblue;
+}
+.text-center{
+    text-align:center;
+}
+.text-left{
+    text-align:left;
+}
+.text-right{
+    text-align:right;
+}
+.text-justify{
+    text-align:justify;
+}
+
